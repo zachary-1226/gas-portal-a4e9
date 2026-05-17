@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gas-portal"
+version = "1.0.0"
+description = "A localized premium Django application for gas utility consumer services management."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Zachary", email = "zachary@example.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Framework :: Django",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "asgiref==3.8.1",
+    "Django==5.1.7",
+    "sqlparse==0.5.3",
+    "tzdata==2025.2"
+]
+
+[project.scripts]
+start = "gas_portal:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["accounts*", "requests*", "services*"]
